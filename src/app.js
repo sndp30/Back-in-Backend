@@ -30,4 +30,16 @@ app.delete("/notes/:index",(req,res)=>{
 })
 
 
+app.patch("/notes/:index",(req,res)=>{
+    const index = req.params.index
+    const description = req.body
+    const title = req.body
+    notes [index] = title, description
+    
+    res.status(200).json({
+        message: "note updated successfully"
+    })
+})
+
+
 module.exports = app;
