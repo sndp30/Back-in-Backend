@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/sndp30/Back-in-Backend#readme",
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "mongoose": "^9.14.2"
   }
 }
